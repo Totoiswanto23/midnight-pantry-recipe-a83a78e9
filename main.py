@@ -6,6 +6,7 @@ ENTRY = 'SMOKY TOMATO BEANS ON GARLIC TOAST (1 serving, 12 min)\nNeed: 1 thick b
 
 def main():
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    assert 600 <= len(ENTRY) <= 1000, "recipe card must fit the length gate"
     out.mkdir(parents=True, exist_ok=True)
     (out / "entry.txt").write_text(ENTRY, encoding="utf-8")
 
