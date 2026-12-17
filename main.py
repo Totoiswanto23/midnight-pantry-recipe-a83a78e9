@@ -1,3 +1,4 @@
+"""Midnight pantry recipe card: exact ratios, timed steps, one pro tip."""
 import os
 from pathlib import Path
 
